@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "878953123550",
+    "firebase_url": "https://oyuntelefon-f8917-default-rtdb.firebaseio.com",
+    "project_id": "oyuntelefon-f8917",
+    "storage_bucket": "oyuntelefon-f8917.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878953123550:android:c2d4c7b8721dd1f1f67c4f",
+        "android_client_info": {
+          "package_name": "com.example.ara_beni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeq7GMZkyPT1d50pbM70PPLY09VRYk1D0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
